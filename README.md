@@ -2,9 +2,9 @@
 
 Convert a MOV video to MP3 with Audio Extractor for Chrome. Take a camera clip or phone recording saved on your computer, keep its soundtrack or a short excerpt, and download a stereo MP3. The conversion runs locally with a choice of four audio bitrates.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-mp3-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-mp3-converter&utm_content=text)
 
 ## Sound from camera and phone recordings
 
@@ -36,4 +36,4 @@ MOV is a container that can hold different audio codecs. Extraction requires a r
 
 The input limit is **128 MiB for the whole MOV file**, and the output limit is **256 MiB**. Work with one video at a time. The marked default audio track is exported in stereo, with the first audio track used when there is no marked default.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-mp3-converter&utm_content=text)**
